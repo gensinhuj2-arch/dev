@@ -1,0 +1,176 @@
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\01_schema.sqlite.sql
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\Vullnerability.exe.config
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\Vullnerability.exe.manifest
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\Vullnerability.application
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\Vullnerability.exe
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\ClosedXML.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\ClosedXML.Parser.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.Framework.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\EntityFramework.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\EntityFramework.SqlServer.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\EPPlus.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\EPPlus.Interfaces.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\ExcelNumberFormat.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\Microsoft.Bcl.HashCode.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\RBush.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\SixLabors.Fonts.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Buffers.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.ComponentModel.Annotations.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Data.SQLite.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Data.SQLite.EF6.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Data.SQLite.Linq.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Memory.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Numerics.Vectors.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Runtime.CompilerServices.Unsafe.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Security.Cryptography.Xml.dll
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\ClosedXML.pdb
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\ClosedXML.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\ClosedXML.Parser.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.Framework.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\EntityFramework.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\EntityFramework.SqlServer.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\EPPlus.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\ExcelNumberFormat.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\Microsoft.Bcl.HashCode.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\RBush.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\SixLabors.Fonts.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Buffers.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Data.SQLite.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Memory.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Numerics.Vectors.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Runtime.CompilerServices.Unsafe.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\bin\x64\Release\System.Security.Cryptography.Xml.xml
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.csproj.AssemblyReference.cache
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.csproj.SuggestedBindingRedirects.cache
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.exe.config
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.Form1.resources
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.Properties.Resources.resources
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.VullCard.resources
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.VullDetailsForm.resources
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.csproj.GenerateResource.cache
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.csproj.CoreCompileInputs.cache
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.exe.manifest
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.application
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnera.C5A6F0E0.Up2Date
+D:\Projects\liteVuln\GitOpus\Vullnerability\obj\x64\Release\Vullnerability.exe
+E:\dp\Vullnerability\bin\x64\Release\Data\01_schema.sqlite.sql
+E:\dp\Vullnerability\bin\x64\Release\Vullnerability.exe.config
+E:\dp\Vullnerability\bin\x64\Release\Vullnerability.exe.manifest
+E:\dp\Vullnerability\bin\x64\Release\Vullnerability.application
+E:\dp\Vullnerability\bin\x64\Release\Vullnerability.exe
+E:\dp\Vullnerability\bin\x64\Release\ClosedXML.dll
+E:\dp\Vullnerability\bin\x64\Release\ClosedXML.Parser.dll
+E:\dp\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.dll
+E:\dp\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.Framework.dll
+E:\dp\Vullnerability\bin\x64\Release\EntityFramework.dll
+E:\dp\Vullnerability\bin\x64\Release\EntityFramework.SqlServer.dll
+E:\dp\Vullnerability\bin\x64\Release\EPPlus.dll
+E:\dp\Vullnerability\bin\x64\Release\EPPlus.Interfaces.dll
+E:\dp\Vullnerability\bin\x64\Release\ExcelNumberFormat.dll
+E:\dp\Vullnerability\bin\x64\Release\Microsoft.Bcl.HashCode.dll
+E:\dp\Vullnerability\bin\x64\Release\Microsoft.IO.RecyclableMemoryStream.dll
+E:\dp\Vullnerability\bin\x64\Release\RBush.dll
+E:\dp\Vullnerability\bin\x64\Release\SixLabors.Fonts.dll
+E:\dp\Vullnerability\bin\x64\Release\System.Buffers.dll
+E:\dp\Vullnerability\bin\x64\Release\System.ComponentModel.Annotations.dll
+E:\dp\Vullnerability\bin\x64\Release\System.Data.SQLite.dll
+E:\dp\Vullnerability\bin\x64\Release\System.Data.SQLite.EF6.dll
+E:\dp\Vullnerability\bin\x64\Release\System.Data.SQLite.Linq.dll
+E:\dp\Vullnerability\bin\x64\Release\System.Memory.dll
+E:\dp\Vullnerability\bin\x64\Release\System.Numerics.Vectors.dll
+E:\dp\Vullnerability\bin\x64\Release\System.Runtime.CompilerServices.Unsafe.dll
+E:\dp\Vullnerability\bin\x64\Release\System.Security.Cryptography.Xml.dll
+E:\dp\Vullnerability\bin\x64\Release\ClosedXML.pdb
+E:\dp\Vullnerability\bin\x64\Release\ClosedXML.xml
+E:\dp\Vullnerability\bin\x64\Release\ClosedXML.Parser.xml
+E:\dp\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.xml
+E:\dp\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.Framework.xml
+E:\dp\Vullnerability\bin\x64\Release\EntityFramework.xml
+E:\dp\Vullnerability\bin\x64\Release\EntityFramework.SqlServer.xml
+E:\dp\Vullnerability\bin\x64\Release\EPPlus.xml
+E:\dp\Vullnerability\bin\x64\Release\ExcelNumberFormat.xml
+E:\dp\Vullnerability\bin\x64\Release\Microsoft.Bcl.HashCode.xml
+E:\dp\Vullnerability\bin\x64\Release\Microsoft.IO.RecyclableMemoryStream.xml
+E:\dp\Vullnerability\bin\x64\Release\RBush.xml
+E:\dp\Vullnerability\bin\x64\Release\SixLabors.Fonts.xml
+E:\dp\Vullnerability\bin\x64\Release\System.Buffers.xml
+E:\dp\Vullnerability\bin\x64\Release\System.Data.SQLite.xml
+E:\dp\Vullnerability\bin\x64\Release\System.Memory.xml
+E:\dp\Vullnerability\bin\x64\Release\System.Numerics.Vectors.xml
+E:\dp\Vullnerability\bin\x64\Release\System.Runtime.CompilerServices.Unsafe.xml
+E:\dp\Vullnerability\bin\x64\Release\System.Security.Cryptography.Xml.xml
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.csproj.AssemblyReference.cache
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.csproj.SuggestedBindingRedirects.cache
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.exe.config
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.Forms.MainForm.resources
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.Forms.VulnerabilityDetailsForm.resources
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.Properties.Resources.resources
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.csproj.GenerateResource.cache
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.csproj.CoreCompileInputs.cache
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.exe.manifest
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.application
+E:\dp\Vullnerability\obj\x64\Release\Vullnera.C5A6F0E0.Up2Date
+E:\dp\Vullnerability\obj\x64\Release\Vullnerability.exe
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\Data\01_schema.sqlite.sql
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\Vullnerability.exe.config
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\Vullnerability.exe.manifest
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\Vullnerability.application
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\Vullnerability.exe
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\ClosedXML.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\ClosedXML.Parser.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.Framework.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\EntityFramework.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\EntityFramework.SqlServer.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\EPPlus.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\EPPlus.Interfaces.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\ExcelNumberFormat.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\Microsoft.Bcl.HashCode.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\Microsoft.IO.RecyclableMemoryStream.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\RBush.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\SixLabors.Fonts.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Buffers.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.ComponentModel.Annotations.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Data.SQLite.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Data.SQLite.EF6.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Data.SQLite.Linq.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Memory.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Numerics.Vectors.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Runtime.CompilerServices.Unsafe.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Security.Cryptography.Xml.dll
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\ClosedXML.pdb
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\ClosedXML.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\ClosedXML.Parser.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\DocumentFormat.OpenXml.Framework.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\EntityFramework.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\EntityFramework.SqlServer.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\EPPlus.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\ExcelNumberFormat.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\Microsoft.Bcl.HashCode.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\Microsoft.IO.RecyclableMemoryStream.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\RBush.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\SixLabors.Fonts.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Buffers.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Data.SQLite.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Memory.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Numerics.Vectors.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Runtime.CompilerServices.Unsafe.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\bin\x64\Release\System.Security.Cryptography.Xml.xml
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.csproj.AssemblyReference.cache
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.csproj.SuggestedBindingRedirects.cache
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.exe.config
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.Forms.MainForm.resources
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.Forms.VulnerabilityDetailsForm.resources
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.Properties.Resources.resources
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.csproj.GenerateResource.cache
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.csproj.CoreCompileInputs.cache
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.exe.manifest
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.application
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnera.C5A6F0E0.Up2Date
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.exe
+F:\All\Диплом + продукт\VulnProjCode\Vullnerability\obj\x64\Release\Vullnerability.Forms.LoginForm.resources
